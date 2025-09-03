@@ -1,0 +1,14 @@
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\bin\Debug\net8.0\Week1FirstApp.exe
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\bin\Debug\net8.0\Week1FirstApp.deps.json
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\bin\Debug\net8.0\Week1FirstApp.runtimeconfig.json
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\bin\Debug\net8.0\Week1FirstApp.dll
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\bin\Debug\net8.0\Week1FirstApp.pdb
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.AssemblyInfoInputs.cache
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.AssemblyInfo.cs
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.csproj.CoreCompileInputs.cache
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.dll
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\refint\Week1FirstApp.dll
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.pdb
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\Week1FirstApp.genruntimeconfig.cache
+D:\Microsoft\projects\Week1FirstApp\Week1FirstApp\obj\Debug\net8.0\ref\Week1FirstApp.dll
